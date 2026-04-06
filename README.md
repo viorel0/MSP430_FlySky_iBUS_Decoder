@@ -1,0 +1,1 @@
+Decoder for iBUS protocol using the MSP430FR2355 microcontroller to interface with a FlySky FS-iA6B receiver. The system acquires telemetry data via UART and measures PWM pulse widths using timer capture mode on both signal edges . Values from each channel are processed in real-time using interrupt vectors and they are displayed on a 16x2 LCD using a I2C connection .
